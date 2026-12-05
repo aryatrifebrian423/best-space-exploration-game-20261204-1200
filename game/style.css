@@ -1,0 +1,41 @@
+/* Starfall Frontier — page chrome. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #03060e;
+  color: #eef3ff;
+  font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+}
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #050914;
+  border: 1px solid #2a3a5c;
+  border-radius: 6px;
+  cursor: crosshair;
+}
+#help {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid #2a3a5c;
+  border-radius: 6px;
+  background: #060c1a;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #c8d2dc;
+}
+#help strong { color: #ffd76a; }
+#help .keys {
+  color: #7fe7ff;
+  border: 1px solid #2a3a5c;
+  border-radius: 3px;
+  padding: 0 5px;
+  background: #0a1024;
+}
